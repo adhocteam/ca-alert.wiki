@@ -17,9 +17,8 @@ https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warning
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/wpc_qpf/MapServer
 > This map is time-enabled, meaning that each individual layer contains time-varying data and can be utilized by clients capable of making map requests that include a time component.
 
-Here's a map of California-only data: https://water.weather.gov/ahps/region_forecast.php?state=ca
-
-![](https://www.dropbox.com/s/3re1sa2y5wldhsc/california-river-gauge-map.png?dl=0)
+Here's a map of California-only data: https://water.weather.gov/ahps/region_forecast.php?state=ca. 
+Existing alert methods are [RSS feeds](https://water.weather.gov/ahps/rss/alerts.php): https://water.weather.gov/ahps2/rss/alert/ca.rss and auto refresh of map when browser window is open. There are supposed to be "[UV alerts](https://www.cpc.ncep.noaa.gov/products/stratosphere/uv_index/uv_alert.shtml)" and [text messages by state](https://www.weather.gov/view/states.php) and [message type](https://www.weather.gov/view/validProds.php), but links to those services appear to be broken at this time. 
 
 ###Weather Hazards (NOAA)###
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Climate_Outlooks/cpc_weather_hazards/MapServer

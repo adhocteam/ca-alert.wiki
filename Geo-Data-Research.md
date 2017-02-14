@@ -19,7 +19,7 @@ https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warning
 
 Here's a map of California-only data: https://water.weather.gov/ahps/region_forecast.php?state=ca
 
-
+![](https://www.dropbox.com/s/3re1sa2y5wldhsc/california-river-gauge-map.png?dl=0)
 
 ###Weather Hazards (NOAA)###
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Climate_Outlooks/cpc_weather_hazards/MapServer

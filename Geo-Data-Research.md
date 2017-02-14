@@ -33,10 +33,14 @@ https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warning
 
 ###Earthquakes (USGS)###
 http://sampleserver3.arcgisonline.com/arcgis/rest/services/Earthquakes/EarthquakesFromLastSevenDays/MapServer
+> Description: This sample service represents the latest earthquakes for the last seven days from the USGS. Data for this service is updated every 10 minutes from the USGS CSV repository- http://earthquake.usgs.gov/earthquakes/catalogs/eqs7day-M1.txt. This is a sample service hosted by ESRI, powered by ArcGIS Server. ESRI reserves the right to change or remove this service at any time and without notice.
 
 ###Tsunami (NOAA)###
 https://maps.ngdc.noaa.gov/arcgis/rest/services/web_mercator/hazards/MapServer
 
 ###Interior Geospatial Emergency Management System (DOI IGEMS)### 
 https://igems.doi.gov/arcgis/rest/services/igems_haz/MapServer
+>This map presents the geospatial locations and additional information for current natural hazards events including earthquakes, hurricanes, floods, and wildfires. This map is part of the Interior Geospatial Emergency Management System (IGEMS) and is supported by the DOI Office of Emergency Management. This map contains data from a variety of public data sources, including non-DOI data, and information about each of these data providers, including specific data source and update frequency is available at: http://igems.doi.gov. 
+
 https://igems.doi.gov/arcgis/rest/services/igems_info/MapServer
+>This map presents the geospatial locations and additional information for global tide monitoring stations, and U.S. stream gages, weather stations and DOI managed lands. This map is part of the Interior Geospatial Emergency Management System (IGEMS) and is supported by the DOI Office of Emergency Management. This map contains data from a variety of public data sources, including non-DOI data, and information about each of these data providers, including specific data source and update frequency is available at: http://igems.doi.gov. 

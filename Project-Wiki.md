@@ -1,0 +1,1 @@
+This is the where we capture notes, research, planning, and other project artifacts.

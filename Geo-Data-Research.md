@@ -12,6 +12,13 @@ https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Observations/ahps_riv_gaug
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/sig_riv_fld_outlk/MapServer
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/wpc_qpf/MapServer
 
+>Service Description:
+>River Gauge current stages and forecasted river stages out to 336 hours
+>Link to graphical web page: http://water.weather.gov/ahps/
+>Link to data download: http://water.weather.gov/ahps/download.php
+>Link to metadata: http://www.nws.noaa.gov/geodata/metadata/ahps_riv_gauges.xml
+>Questions/Concerns about the service, please contact the IDP-GIS team at idp.gis.support@noaa.gov.
+
 ###Weather Hazards (NOAA)###
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Climate_Outlooks/cpc_weather_hazards/MapServer
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/watch_warn_adv/MapServer

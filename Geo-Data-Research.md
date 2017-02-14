@@ -37,6 +37,7 @@ http://sampleserver3.arcgisonline.com/arcgis/rest/services/Earthquakes/Earthquak
 
 ###Tsunami (NOAA)###
 https://maps.ngdc.noaa.gov/arcgis/rest/services/web_mercator/hazards/MapServer
+>Natural hazards such as earthquakes, tsunamis, and volcanoes affect both coastal and inland areas. Long-term data from these events can be used to establish the past record of natural hazard event occurrences, which is important for planning, response, and mitigation of future events. NOAA's National Centers for Environmental Information (NCEI) plays a major role in post-event data collection. The data in this archive is gathered from scientific and scholarly sources, regional and worldwide catalogs, tide gauge reports, individual event reports, and unpublished works. For more information, please see: http://ngdc.noaa.gov/hazard/hazards.shtml
 
 ###Interior Geospatial Emergency Management System (DOI IGEMS)### 
 https://igems.doi.gov/arcgis/rest/services/igems_haz/MapServer

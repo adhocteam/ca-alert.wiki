@@ -9,12 +9,7 @@ Active Fire Boundaries are a service of [USGS GeoMAC](https://www.geomac.gov/), 
 
 ###River Gauge - Current and Forecast (NOAA)###
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Observations/ahps_riv_gauges/MapServer
->Service Description:
->River Gauge current stages and forecasted river stages out to 336 hours
->Link to graphical web page: http://water.weather.gov/ahps/
->Link to data download: http://water.weather.gov/ahps/download.php
->Link to metadata: http://www.nws.noaa.gov/geodata/metadata/ahps_riv_gauges.xml
->Questions/Concerns about the service, please contact the IDP-GIS team at idp.gis.support@noaa.gov.
+>Service Description: River Gauge current stages and forecasted river stages out to 336 hours
 
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/sig_riv_fld_outlk/MapServer
 > Service Description: Significant River Flooding Outlooks

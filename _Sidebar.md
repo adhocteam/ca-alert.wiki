@@ -1,8 +1,9 @@
-**Product Documentation**
+**Product Documentation**  
 
 **Research**  
-[Geo Data Research](https://github.com/adhocteam/ca-alert/wiki/Geo-Data-Research)
+[Geo Data Research](https://github.com/adhocteam/ca-alert/wiki/Geo-Data-Research)  
 
-**Meeting Notes**
+**Meeting Notes**  
+[Kickoff Call Meeting Notes](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes)  
 
-**The Team**
+**The Team**  

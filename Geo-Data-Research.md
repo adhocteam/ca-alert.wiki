@@ -9,19 +9,24 @@ Active Fire Boundaries are a service of [USGS GeoMAC](https://www.geomac.gov/), 
 
 ###River Gauge - Current and Forecast (NOAA)###
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Observations/ahps_riv_gauges/MapServer
-https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/sig_riv_fld_outlk/MapServer
-https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/wpc_qpf/MapServer
-
 >Service Description:
 >River Gauge current stages and forecasted river stages out to 336 hours
 >Link to graphical web page: http://water.weather.gov/ahps/
 >Link to data download: http://water.weather.gov/ahps/download.php
 >Link to metadata: http://www.nws.noaa.gov/geodata/metadata/ahps_riv_gauges.xml
 >Questions/Concerns about the service, please contact the IDP-GIS team at idp.gis.support@noaa.gov.
+https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/sig_riv_fld_outlk/MapServer
+> Service Description: Significant River Flooding Outlooks
+https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/wpc_qpf/MapServer
+> This map is time-enabled, meaning that each individual layer contains time-varying data and can be utilized by clients capable of making map requests that include a time component.
 
 ###Weather Hazards (NOAA)###
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Climate_Outlooks/cpc_weather_hazards/MapServer
+>Temperature, precipitation, flooding, high winds, high waves, and wildfire/drought hazards for the U.S. through 14 days. Definitions for thresholds of what constitutes are hazard are in http://www.nws.noaa.gov/directives/sym/pd01010001curr.pdf
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/watch_warn_adv/MapServer
+>Watch - A watch is used when the risk of a hazardous weather or hydrologic event has increased significantly, but its occurrence, location, and/or timing is still uncertain. It is intended to provide enough lead time so that those who need to set their plans in motion can do so.
+>Warning - A warning is issued when a hazardous weather or hydrologic event is occurring, is imminent, or has a very high probability of occurring. A warning is used for conditions posing a threat to life or property.
+>Advisory - The expected weather condition has a pretty good chance of occurring, even a likely chance of occurring, but typically an advisory is used for less severe type of weather conditions. A Wind Advisory might be issued or a Freezing Rain Advisory issued instead of a High Wind Warning or an ice Storm Warning.
 
 ###Earthquakes (USGS)###
 http://sampleserver3.arcgisonline.com/arcgis/rest/services/Earthquakes/EarthquakesFromLastSevenDays/MapServer

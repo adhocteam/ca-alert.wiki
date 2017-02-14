@@ -17,6 +17,10 @@ https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warning
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/wpc_qpf/MapServer
 > This map is time-enabled, meaning that each individual layer contains time-varying data and can be utilized by clients capable of making map requests that include a time component.
 
+Here's a map of California-only data: https://water.weather.gov/ahps/region_forecast.php?state=ca
+
+
+
 ###Weather Hazards (NOAA)###
 https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Climate_Outlooks/cpc_weather_hazards/MapServer
 >Temperature, precipitation, flooding, high winds, high waves, and wildfire/drought hazards for the U.S. through 14 days. Definitions for thresholds of what constitutes are hazard are in http://www.nws.noaa.gov/directives/sym/pd01010001curr.pdf

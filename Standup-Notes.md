@@ -2,25 +2,31 @@
 - What is blocking us?  
 - Are we on track to deliver on 2/28?  
 
-Laura
-Wryen
-Aubrey
-DanX
-Danny
-Leanna
-Greg
-Juliana
+Laura  
+Wryen  
+Aubrey  
+DanX  
+Danny  
+Leanna  
+Greg  
+Juliana  
 
 # 2.15.2017
 
-Laura
-Wryen
-Aubrey
-DanX
-Danny
-Leanna
-Greg
-Juliana
+Laura  
+
+Wryen  
+- Sprint Planning Meetings 1 & 2 are out  
+- Added [Issue 26](https://github.com/adhocteam/ca-alert/issues/26)  
+- Grooming with Leanna & Aubrey  
+- tonight: reviewing playbook for impacts on delivery goals  
+- No Blockers  
+Aubrey  
+DanX  
+Danny  
+Leanna  
+Greg  
+Juliana  
 
 
 # 2.14.17

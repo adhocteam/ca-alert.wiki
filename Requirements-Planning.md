@@ -3,7 +3,7 @@
 **How should the admin specify a notification?**
 Does it need to be geographic, like where they draw a bounding box? Or would it just go to everybody?
 
-**Pick a point on the map and define a radius. 
+**Pick a point on the map and define a radius. Interface YTBD 
 
 **What kind of data would they want to track, analyze, and visualize?** Do they need to see all of the hazards on a map along with user locations? Do they need to see a list with the name of each hazard and how many people were alerted for it?
 

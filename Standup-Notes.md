@@ -8,6 +8,7 @@ Aubrey
 DanX  
 Danny  
 Leanna  
+Paul  
 Greg  
 Juliana  
 
@@ -40,6 +41,9 @@ Leanna
 - Reqs Clarification
 - Sat in on Research Call
 - Backlog Grooming - needs input from greg
+
+Paul  
+-  have initial frontend env set up, will PR this evening  
 
 Greg  
 - no updates

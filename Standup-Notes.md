@@ -1,11 +1,31 @@
-- What did we learn today?  
-- What is ready to user test tomorrow?  
+- What is ready to user testing tomorrow?  
 - What is blocking us?  
 - Are we on track to deliver on 2/28?  
 
+Laura
+Wryen
+Aubrey
+DanX
+Danny
+Leanna
+Greg
+Juliana
+
+# 2.15.2017
+
+Laura
+Wryen
+Aubrey
+DanX
+Danny
+Leanna
+Greg
+Juliana
+
+
 # 2.14.17
 
-- What is ready to user test tomorrow?  
+- What is ready to user testing tomorrow?  
 -- [User Research Participation Survey](https://adhocteamus.wufoo.com/forms/z2a3yzs0b6ppaq/) is ready to roll  
 - Are we on track to deliver on 2/28?  YES
 

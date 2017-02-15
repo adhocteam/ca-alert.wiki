@@ -14,6 +14,7 @@ Juliana
 # 2.15.2017
 
 Laura  
+- First Call; went well. (link to notes)
 
 Wryen  
 - Sprint Planning Meetings 1 & 2 are out  
@@ -21,13 +22,31 @@ Wryen
 - Grooming with Leanna & Aubrey  
 - tonight: reviewing playbook for impacts on delivery goals  
 - No Blockers  
-Aubrey  
-DanX  
-Danny  
-Leanna  
-Greg  
-Juliana  
 
+Aubrey  
+- stood up CI workflow github > codeship > hiroku
+- looking into geo data, paul might take over data formatting
+- next: working on api endpoints, add CI notes to github repo wiki
+
+DanX  
+- Admin System conversation with Leanna & Aubrey  
+
+Danny  
+- Picking up with Laura on research
+- next: process map outline based on core stories, wireframe bits & pieces
+
+Leanna  
+- Finished Paperwork, ready for Greg to Sign
+- Reqs Clarification
+- Sat in on Research Call
+- Backlog Grooming - needs input from greg
+
+Greg  
+- no updates
+- paperwork on track for user research rewards
+
+Juliana  
+- no updates, approved paperwork
 
 # 2.14.17
 

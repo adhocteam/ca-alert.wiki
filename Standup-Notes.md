@@ -12,6 +12,54 @@ Paul
 Greg  
 Juliana  
 
+# 2.16.17
+
+- What is ready to user testing tomorrow?  
+-- [User Research Participation Survey](https://adhocteamus.wufoo.com/forms/z2a3yzs0b6ppaq/) is ready to roll  
+- Are we on track to deliver on 2/28?  YES
+
+*Notes*
+Laura 
+- addition backup times for Exploratory Research
+- still working on getting participation survey into cohorts
+- Feed back on the Early Research in Google Doc
+- Laura will drop in research assets to github
+- Budget: $5 to volunteer, $25 per 30 min session
+
+Wryen
+- Tonight: RTF PDF and updating tickets with references
+- Playbook review 
+
+Aubrey
+- Finished acct creation and updating API endpoints
+- Added Swagger (pain in the butt)
+- Places endpoint, will finish today
+- Can work on FE stuff 
+
+DanX
+- Thinking
+- Alarms: 
+1. USDS Playbook and Requirements - how to document Leanna product ownership
+2. How do we create the technical approach artifact?
+
+Danny
+- Resident process map is ready for review 
+- Admin process map will be done today
+- Changes based on Mel's feedback
+- Defining user types and their associated technology
+
+Leanna
+- Sat in on research session
+- Made product decisions with Aubrey and Danny 
+
+Greg
+- Action Item: Get Gift-cards
+- Took care of Twilio upgrade
+- need to rethink PO role: Leanna is new PO
+
+Juliana
+- need an invite from Leanna
+
 # 2.15.2017
 
 Laura  

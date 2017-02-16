@@ -1,15 +1,15 @@
 ## Major types of hazard data to include in prototype
 
-* Extreme weather - temperature: Weather Hazards (NOAA) - U.S. Hazards Outlook - 3-7 Day Temperature Outlook
-* Extreme weather - precipitation: Weather Hazards (NOAA) - U.S. Hazards Outlook - 3-7 Day Precipitation Outlook
-* Extreme weather - winds: DOI IGEMS General Data - Wind Conditions
-* Extreme weather - droughts: Weather Hazards (NOAA) - U.S. Hazards Outlook - 3-7 Day WildFire/Drought
-* Extreme weather - fires: Active Fire Boundaries (USGS GeoMAC) - Current Fires
-* Extreme weather - floods: DOI IGEMS Natural Hazards - Floods
-* Earthquakes: DOI IGEMS Natural Hazards - Earthquakes
-* Tsunami: Tsunami (NOAA) - Tsunami and other hazards - Tsunami Events [green squares]
-* Volcanoes: Tsunami (NOAA) - Tsunami and other hazards - Significant Volcanic Eruptions
-* Hurricanes: DOI IGEMS Natural Hazards - Hurricanes
+* **Extreme weather - temperature:** Weather Hazards (NOAA) - U.S. Hazards Outlook - 3-7 Day Temperature Outlook
+* **Extreme weather - precipitation:** Weather Hazards (NOAA) - U.S. Hazards Outlook - 3-7 Day Precipitation Outlook
+* **Extreme weather - winds:** DOI IGEMS General Data - Wind Conditions
+* **Extreme weather - droughts:** Weather Hazards (NOAA) - U.S. Hazards Outlook - 3-7 Day WildFire/Drought
+* **Extreme weather - fires:** Active Fire Boundaries (USGS GeoMAC) - Current Fires
+* **Extreme weather - floods:** DOI IGEMS Natural Hazards - Floods
+* **Earthquakes:** DOI IGEMS Natural Hazards - Earthquakes
+* **Tsunami:** Tsunami (NOAA) - Tsunami and other hazards - Tsunami Events [green squares]
+* **Volcanoes:** Tsunami (NOAA) - Tsunami and other hazards - Significant Volcanic Eruptions
+* **Hurricanes:** DOI IGEMS Natural Hazards - Hurricanes
 
 Based on links provided in Prototype B Resources.pdf
 

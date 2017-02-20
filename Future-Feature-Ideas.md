@@ -1,0 +1,1 @@
+1. Show Alerts to Residents at the account signup page based on browser location. Demonstrates the value proposition to prospective resident users

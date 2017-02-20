@@ -12,6 +12,14 @@ Paul
 Greg  
 Juliana  
 
+# 2.17.17
+
+Paul: finished hazards reading API, looking to finish basic front end saturday
+Wryen: no updates
+Aubrey - finished Auth & places API; working on address API
+Danny & Mel: finished workflows. next: Admin Wireframes
+Leanna: User interview with Laura, Q&A Review with Danny & DanX
+
 # 2.16.17
 
 - What is ready to user testing tomorrow?  

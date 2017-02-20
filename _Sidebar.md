@@ -1,14 +1,21 @@
-**Product Documentation**  
+**Planning**  
+[Requirements](https://github.com/adhocteam/ca-alert/wiki/Requirements-Planning)  
+[USDS Playbook Check List](https://github.com/adhocteam/ca-alert/wiki/USDS-Playbook-Checklist)  
+
+**Product**  
+[Process Map](https://github.com/adhocteam/ca-alert/wiki/Design---Proces-Map)   
+[Hazard Data Sources](https://github.com/adhocteam/ca-alert/wiki/Hazard-data-sources)  
+
+**Methods**   
+[Prototype Team](https://github.com/adhocteam/ca-alert/wiki/Sprint-Team-Team)  
+[Code Review, Continuous Integration, & Deployment Process](https://github.com/adhocteam/ca-alert/wiki/Code-review,-continuous-integration,-and-deployment-processes)    
+[Continuous Monitoring](https://github.com/adhocteam/ca-alert/wiki/Continuous-Monitoring)  
+[Kickoff Call Notes](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes)  
+[Stanup Notes](https://github.com/adhocteam/ca-alert/wiki/Standup-Notes)  
 
 **Research**  
-[Geo Data Research](https://github.com/adhocteam/ca-alert/wiki/Geo-Data-Research)  
-[Existing government-based alert systems](https://github.com/adhocteam/ca-alert/wiki/Existing-government-based-alert-systems)
+[Other Government Alert Systems](https://github.com/adhocteam/ca-alert/wiki/Existing-government-based-alert-systems)  
+[GEO Data Research](https://github.com/adhocteam/ca-alert/wiki/Geo-Data-Research)  
 
-**Hazard data**  
-[Hazard data sources](https://github.com/adhocteam/ca-alert/wiki/Hazard-data-sources)
+**Technical Approach**  
 
-**Meeting Notes**  
-[Kickoff Call Meeting Notes](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes)  
-[Standup Notes](https://github.com/adhocteam/ca-alert/wiki/Standup-Notes)  
-
-**The Team**  

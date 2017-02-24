@@ -1,24 +1,24 @@
 # Resident Create Account
-1. Click Create Account
-{insert image}
-2. Enter Email & Password
-{insert image}
-3. Click on Email Validation Link
-{insert image}
+1. Click Create Account  
+{insert image}  
+2. Enter Email & Password  
+{insert image}  
+3. Click on Email Validation Link  
+{insert image}  
 
-# Resident Log In
-1. Enter Email & Password
-2. Click Log In
-{insert image}
+# Resident Log In  
+1. Enter Email & Password  
+2. Click Log In  
+{insert image}  
 
-# Resident Activities
-1. Add a Place
-{insert image}
-2. Search for a Place
-{insert image}
-3. Name a Place
-{insert image}
-4. Click Save
+# Resident Activities  
+1. Add a Place  
+{insert image}  
+2. Search for a Place  
+{insert image}  
+3. Name a Place  
+{insert image}  
+4. Click Save  
 
 ## Sign up
 * Define which locations you'd like to track (your own and your loved one's) 

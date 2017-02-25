@@ -13,11 +13,12 @@ Greg
 Juliana  
 
 #2.24.17
-Wryen - validating & testing completed tickets, found an issue adding places
-Graham - getting up to speed
-Greg - no updates, next: review ReadMe, available for testing
-Laura - 2nd Gov. Employee Interview today. [Raw notes](https://drive.google.com/drive/folders/0B19hZbOflvT6MThRa3I5NmlISDA). Blocker: Still need more residents for user testing
-Mel - working on homepage design 
+Wryen - validating & testing completed tickets, found an issue adding places  
+Graham - getting up to speed  
+Greg - no updates, next: review ReadMe, available for testing  
+Laura - 2nd Gov. Employee Interview today. [Raw notes](https://drive.google.com/drive/folders/0B19hZbOflvT6MThRa3I5NmlISDA). Blocker: Still need more residents for user testing  
+Mel - working on homepage design   
+Juliana - Administrative materials review is complete, Mailing of CA foreign LLC business registration is complete, business license not filed because we don't qualify to file this registration unless we reasonably expect to have more than 10 employees in CA for this program in 2017, certificate of insurance ordered from The Hartford for digital delivery to @leanna on 2/21. Need to verify next week that she received it. => All Administrative tasks assigned to me are DONE. 
 
 #2.23.17
 Aubrey - Updated Documentation ReadMe.md with USDS notes, Question & Response Details. Next: API Endpoints for Admin Reporting  

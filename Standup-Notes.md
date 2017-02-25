@@ -12,6 +12,22 @@ Paul
 Greg  
 Juliana  
 
+#2.24.17
+Wryen - validating & testing completed tickets, found an issue adding places
+Graham - getting up to speed
+Greg - no updates, next: review ReadMe, available for testing
+Laura - 2nd Gov. Employee Interview today. [Raw notes](https://drive.google.com/drive/folders/0B19hZbOflvT6MThRa3I5NmlISDA). Blocker: Still need more residents for user testing
+Mel - working on homepage design 
+
+#2.23.17
+Aubrey - Updated Documentation ReadMe.md with USDS notes, Question & Response Details. Next: API Endpoints for Admin Reporting  
+Danny - 2 feedback sessions, prepping for wireframe branch, next: front end styling  
+Laura - 2 feedback sessions, working on research summary, blocker: need more participants 
+Mel - No updates
+Paul - Added UI for Admin manual alerts, Onboarding Graham Smith to help out with front end, next: searching for users to create new admins
+Wryen - no updates, spent most of the day on a plane
+
+
 # 2.17.17
 
 Paul: finished hazards reading API, looking to finish basic front end saturday

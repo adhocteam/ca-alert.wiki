@@ -1,17 +1,3 @@
-- What is ready to user testing tomorrow?  
-- What is blocking us?  
-- Are we on track to deliver on 2/28?  
-
-Laura  
-Wryen  
-Aubrey  
-DanX  
-Danny  
-Leanna  
-Paul  
-Greg  
-Juliana  
-
 #2.24.17
 Wryen - validating & testing completed tickets, found an issue adding places  
 Graham - getting up to speed  

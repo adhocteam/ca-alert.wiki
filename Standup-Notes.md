@@ -9,107 +9,106 @@ Juliana - Administrative materials review is complete, Mailing of CA foreign LLC
 #2.23.17
 Aubrey - Updated Documentation ReadMe.md with USDS notes, Question & Response Details. Next: API Endpoints for Admin Reporting  
 Danny - 2 feedback sessions, prepping for wireframe branch, next: front end styling  
-Laura - 2 feedback sessions, working on research summary, blocker: need more participants 
-Mel - No updates
-Paul - Added UI for Admin manual alerts, Onboarding Graham Smith to help out with front end, next: searching for users to create new admins
-Wryen - no updates, spent most of the day on a plane
+Laura - 2 feedback sessions, working on research summary, blocker: need more participants  
+Mel - No updates  
+Paul - Added UI for Admin manual alerts, Onboarding Graham Smith to help out with front end, next: searching for users to create new admins  
+Wryen - no updates, spent most of the day on a plane  
 
 
 # 2.17.17
 
-Paul: finished hazards reading API, looking to finish basic front end saturday
-Wryen: no updates
-Aubrey - finished Auth & places API; working on address API
-Danny & Mel: finished workflows. next: Admin Wireframes
-Leanna: User interview with Laura, Q&A Review with Danny & DanX
+Paul: finished hazards reading API, looking to finish basic front end Saturday  
+Wryen: no updates  
+Aubrey - finished Auth & places API; working on address API  
+Danny & Mel: finished workflows. next: Admin Wireframes  
+Leanna: User interview with Laura, Q&A Review with Danny & DanX  
 
 # 2.16.17
 
 - What is ready to user testing tomorrow?  
--- [User Research Participation Survey](https://adhocteamus.wufoo.com/forms/z2a3yzs0b6ppaq/) is ready to roll  
-- Are we on track to deliver on 2/28?  YES
+-- [User Research Participation Survey](https://adhocteamus.wufoo.com/forms/z2a3yzs0b6ppaq/) is ready to roll    
+- Are we on track to deliver on 2/28?  YES  
 
-*Notes*
 Laura 
-- addition backup times for Exploratory Research
-- still working on getting participation survey into cohorts
-- Feed back on the Early Research in Google Doc
-- Laura will drop in research assets to github
-- Budget: $5 to volunteer, $25 per 30 min session
+- addition backup times for Exploratory Research  
+- still working on getting participation survey into cohorts  
+- Feed back on the Early Research in Google Doc  
+- Laura will drop in research assets to github  
+- Budget: $5 to volunteer, $25 per 30 min session  
 
 Wryen
-- Tonight: RTF PDF and updating tickets with references
-- Playbook review 
+- Tonight: RTF PDF and updating tickets with references  
+- Playbook review   
 
 Aubrey
-- Finished acct creation and updating API endpoints
-- Added Swagger (pain in the butt)
-- Places endpoint, will finish today
-- Can work on FE stuff 
+- Finished acct creation and updating API endpoints  
+- Added Swagger (pain in the butt)  
+- Places endpoint, will finish today  
+- Can work on FE stuff   
 
 DanX
-- Thinking
-- Alarms: 
-1. USDS Playbook and Requirements - how to document Leanna product ownership
-2. How do we create the technical approach artifact?
+- Thinking  
+- Alarms:   
+1. USDS Playbook and Requirements - how to document Leanna product ownership  
+2. How do we create the technical approach artifact?  
 
-Danny
-- Resident process map is ready for review 
-- Admin process map will be done today
-- Changes based on Mel's feedback
-- Defining user types and their associated technology
+Danny  
+- Resident process map is ready for review   
+- Admin process map will be done today  
+- Changes based on Mel's feedback  
+- Defining user types and their associated technology  
 
 Leanna
-- Sat in on research session
-- Made product decisions with Aubrey and Danny 
+- Sat in on research session  
+- Made product decisions with Aubrey and Danny   
 
-Greg
-- Action Item: Get Gift-cards
-- Took care of Twilio upgrade
-- need to rethink PO role: Leanna is new PO
+Greg  
+- Action Item: Get Gift-cards  
+- Took care of Twilio upgrade  
+- need to rethink PO role: Leanna is new PO  
 
-Juliana
-- need an invite from Leanna
+Juliana  
+- need an invite from Leanna  
 
 # 2.15.2017
 
 Laura  
-- First Call; went well. (link to notes)
+- First Call; went well. (link to notes)  
 
 Wryen  
 - Sprint Planning Meetings 1 & 2 are out  
-- Added [Issue 26](https://github.com/adhocteam/ca-alert/issues/26)  
+- Added [Issue 26](https://github.com/adhocteam/ca-alert/issues/26)   
 - Grooming with Leanna & Aubrey  
 - tonight: reviewing playbook for impacts on delivery goals  
 - No Blockers  
 
 Aubrey  
-- stood up CI workflow github > codeship > hiroku
-- looking into geo data, paul might take over data formatting
-- next: working on api endpoints, add CI notes to github repo wiki
+- stood up CI workflow github > codeship > hiroku  
+- looking into geo data, paul might take over data formatting  
+- next: working on api endpoints, add CI notes to github repo wiki  
 
 DanX  
 - Admin System conversation with Leanna & Aubrey  
 
 Danny  
-- Picking up with Laura on research
-- next: process map outline based on core stories, wireframe bits & pieces
+- Picking up with Laura on research  
+- next: process map outline based on core stories, wireframe bits & pieces  
 
 Leanna  
-- Finished Paperwork, ready for Greg to Sign
-- Reqs Clarification
-- Sat in on Research Call
-- Backlog Grooming - needs input from greg
+- Finished Paperwork, ready for Greg to Sign  
+- Reqs Clarification  
+- Sat in on Research Call  
+- Backlog Grooming - needs input from greg  
 
 Paul  
 -  have initial frontend env set up, will PR this evening  
 
 Greg  
-- no updates
-- paperwork on track for user research rewards
+- no updates  
+- paperwork on track for user research rewards  
 
 Juliana  
-- no updates, approved paperwork
+- no updates, approved paperwork  
 
 # 2.14.17
 

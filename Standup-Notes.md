@@ -1,3 +1,10 @@
+#2.27.17
+Aubrey - Helping gram, Technical Approach Document, Admin Reporting API work next  
+Danny - working with Paul & Graham to remove blockers running locally, next implement mockups  
+Graham - added SMS front end, looking into bug on https://github.com/adhocteam/ca-alert/issues/38, starting work  
+Paul - refreshing the hazard data & normalizing the data, need to figure out how to trigger as alerts  
+Wryen - 
+
 #2.24.17
 Wryen - validating & testing completed tickets, found an issue adding places  
 Graham - getting up to speed  

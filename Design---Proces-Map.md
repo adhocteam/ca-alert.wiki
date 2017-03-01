@@ -12,13 +12,29 @@
 {insert image}  
 
 # Resident Activities  
-1. Add a Place  
+## Add a Place  
 {insert image}  
-2. Search for a Place  
+
+1. Search for a Place  
 {insert image}  
-3. Name a Place  
+2. Name a Place  
 {insert image}  
-4. Click Save  
+3. Click Save  
+4. Add Another Place
+
+## Set Communications Preferences
+{inset image}
+
+1. Add a Phone Number
+{inset image}
+2. Confirm Phone Number
+{inset image}
+3. Deactivate a Phone Number
+{inset image}
+4. Activate a Phone Number
+{inset image}
+
+3. View Previous Alerts
 
 ## Sign up
 * Define which locations you'd like to track (your own and your loved one's) 

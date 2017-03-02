@@ -1,4 +1,4 @@
-Welcome to the ca-alert wiki!
+Welcome to the CAlerts wiki!
 
 **Planning**  
 [Requirements](https://github.com/adhocteam/ca-alert/wiki/Requirements-Planning)  

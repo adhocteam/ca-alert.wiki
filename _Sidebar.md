@@ -11,7 +11,7 @@
 [Code Review, Continuous Integration, & Deployment Process](https://github.com/adhocteam/ca-alert/wiki/Code-review,-continuous-integration,-and-deployment-processes)    
 [Continuous Monitoring](https://github.com/adhocteam/ca-alert/wiki/Continuous-Monitoring)  
 [Kickoff Call Notes](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes)  
-[Stanup Notes](https://github.com/adhocteam/ca-alert/wiki/Standup-Notes)  
+[Standup Notes](https://github.com/adhocteam/ca-alert/wiki/Standup-Notes)  
 
 **Research**  
 [Other Government Alert Systems](https://github.com/adhocteam/ca-alert/wiki/Existing-government-based-alert-systems)  

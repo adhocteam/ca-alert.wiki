@@ -5,7 +5,7 @@ Welcome to the ca-alert wiki!
 [USDS Playbook Check List](https://github.com/adhocteam/ca-alert/wiki/USDS-Playbook-Checklist)  
 
 **Product**  
-[User Documentation]https://github.com/adhocteam/ca-alert/wiki/User-Documentation)   
+[User Documentation](https://github.com/adhocteam/ca-alert/wiki/User-Documentation)   
 [Hazard Data Sources](https://github.com/adhocteam/ca-alert/wiki/Hazard-data-sources)  
 [Future Feature Ideas](https://github.com/adhocteam/ca-alert/wiki/Future-Feature-Ideas)
 

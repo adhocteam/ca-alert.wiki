@@ -50,7 +50,7 @@
 {insert image}  
 
 ## Analytics
-**Communication Methods** - shows the number of users currently signed up for each communication method
-**User Signups** - shows the number of new users that signed up over the last eight days
-**Alerts** - shows the total number of alerts sent over all methods on a given day 
+**Communication Methods** - shows the number of users currently signed up for each communication method  
+**User Signups** - shows the number of new users that signed up over the last eight days  
+**Alerts** - shows the total number of alerts sent over all methods on a given day  
 {insert image}  

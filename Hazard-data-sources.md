@@ -146,7 +146,7 @@ Shapefile downloads:
 
 [cpc_weather_hazard]: https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Climate_Outlooks/cpc_weather_hazards/MapServer
 
-### [Short and long fuse watches, warnings and advisories][watch_warn_adv]
+### [Short and long fuse watches, warnings, and advisories][watch_warn_adv]
 
 [watch_warn_adv]: https://idpgis.ncep.noaa.gov/arcgis/rest/services/NWS_Forecasts_Guidance_Warnings/watch_warn_adv/MapServer
 
@@ -165,7 +165,7 @@ A better source is [here](http://earthquake.usgs.gov/earthquakes/feed/v1.0/geojs
 
 #### Layers
 
-* `Earthquakes from last 7 days` (0)
+* `Earthquakes from last seven days` (0)
 
 ## Tsunami (NOAA)
 

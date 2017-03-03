@@ -34,38 +34,23 @@
 4. Activate a Phone Number
 {inset image}
 
-3. View Previous Alerts
+### View Previous Alerts
 
-## Sign up
-* Define which locations you'd like to track (your own and your loved one's) 
-* Define how you'd like to be contacted 
-* (?) Ability to alert loved ones of your status
-* (Strike thru) Define how you'd like to be contacted for each location - bad imminent physical danger - will contact you unless you opt out
-* Submit
+1. View All Alerts Sent to your places  
+{insert image}  
+2. Click on Alerts to see the details of each Alert  
+{insert image}  
 
-##Home Screen - Inbox 
-* review and/or delete received notifications 
-* ability to adjust account settings 
+# Admin Users 
 
-##Log out 
+## Alerts
+1. Click on an Alert to view previously created Alerts
+{insert image}  
+2. Create a new Alert
+{insert image}  
 
-##Reset password
-
-##Delete Account
-
-Ask about time data associated with events
-
-#Admin Users - same log in and interface
-
-* Invited to be an admin via email 
-* Get to the thing
-* Sign up
-
-
-##Dashboard
-* See any active alerts 
-* Ability to compose manual alert 
-* TITLE - COPY - LINK - PHONE NUMBER - minimal structure because there are emergencies we cannot foresee
-* Ability to publish alert 
-* View list of recent hazards sorted by type of hazards would have analytics re: how many people were notified and by what method
-* Receive data about who is okay and where they are located 
+## Analytics
+**Communication Methods** - shows the number of users currently signed up for each communication method
+**User Signups** - shows the number of new users that signed up over the last eight days
+**Alerts** - shows the total number of alerts sent over all methods on a given day 
+{insert image}  

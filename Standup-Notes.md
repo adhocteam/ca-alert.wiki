@@ -1,14 +1,14 @@
 # 3.2.17
 - Team Reviewed all open tickets for blockers
-- Team goal: stop editing repo at 2pm EST
-- Code Freeze at 12pm EST
+- Team goal: stop editing repo at 2 pm EST
+- Code Freeze at 12 pm EST
 - Full court press on testing in the morning
-- Address any issues that crop up in testing as they are found in the mornining
+- Address any issues that crop up in testing as they are found in the morning
 - Final Prose review tonight on all repo readme.md files and wiki
 
 # 3.1.17
 - Aubrey - working on README.md and USDS checklist
-- Mel - working on patternlab, need to review with Danny; other notification systems research, filling Front End style where she can
+- Mel - working on pattern lab, need to review with Danny; other notification systems research, filling Front End style where she can
 - Paul - finished Hazard updates
 - Wryen - logged a lot of bugs that need team prioritization
 - Everyone - Review open items and re-prioritize backlog
@@ -45,8 +45,8 @@ Wryen - no updates, spent most of the day on a plane
 
 Paul: finished hazards reading API, looking to finish basic front end Saturday  
 Wryen: no updates  
-Aubrey - finished Auth & places API; working on address API  
-Danny & Mel: finished workflows. next: Admin Wireframes  
+Aubrey - finished Auth & Places API; working on address API  
+Danny & Mel: finished workflows. Next: Admin Wireframes  
 Leanna: User interview with Laura, Q&A Review with Danny & DanX  
 
 # 2.16.17
@@ -58,8 +58,8 @@ Leanna: User interview with Laura, Q&A Review with Danny & DanX
 Laura 
 - addition backup times for Exploratory Research  
 - still working on getting participation survey into cohorts  
-- Feed back on the Early Research in Google Doc  
-- Laura will drop in research assets to github  
+- Feedback on the Early Research in Google Doc  
+- Laura will drop in research assets to GitHub  
 - Budget: $5 to volunteer, $25 per 30 min session  
 
 Wryen
@@ -99,7 +99,7 @@ Juliana
 # 2.15.2017
 
 Laura  
-- First Call; went well. (link to notes)  
+- The first Call; went well. (link to notes)  
 
 Wryen  
 - Sprint Planning Meetings 1 & 2 are out  
@@ -109,9 +109,9 @@ Wryen
 - No Blockers  
 
 Aubrey  
-- stood up CI workflow github > codeship > hiroku  
-- looking into geo data, paul might take over data formatting  
-- next: working on api endpoints, add CI notes to github repo wiki  
+- stood up CI workflow GitHub > codeship > Heroku  
+- looking into geo data, Paul might take over data formatting  
+- next: working on API endpoints, add CI notes to GitHub repo wiki  
 
 DanX  
 - Admin System conversation with Leanna & Aubrey  
@@ -124,10 +124,10 @@ Leanna
 - Finished Paperwork, ready for Greg to Sign  
 - Reqs Clarification  
 - Sat in on Research Call  
-- Backlog Grooming - needs input from greg  
+- Backlog Grooming - needs input from Greg  
 
 Paul  
--  have initial frontend env set up, will PR this evening  
+-  have initial frontend environment set up, will PR this evening  
 
 Greg  
 - no updates  
@@ -146,17 +146,17 @@ Juliana
 Laura 
 - addition backup times for Exploratory Research
 - still working on getting participation survey into cohorts
-- Feed back on the Early Research in Google Doc
-- Laura will drop in research assets to github
+- Feedback on the Early Research in Google Doc
+- Laura will drop in research assets to GitHub
 - Budget: $5 to volunteer, $25 per 30 min session
 
 Wryen
-- Bare-bones User Stories are up in gethub
+- Bare-bones User Stories are up in GitHub
 - need feedback from Aubrey & Danny
 - No Blockers
 
 Aubrey
-- sub-directory issue with build pipline
+- the sub-directory issue with build pipeline
 - looked into data-sources, needs clarity on what to focus on
 - looking to 
 
@@ -170,7 +170,7 @@ Danny
 
 Leanna
 - worked with Laura on research
-- blocked by dan on wufoo survey
+- blocked by Dan on wufoo survey
 
 Greg
 - Action Item: Get Gift-cards

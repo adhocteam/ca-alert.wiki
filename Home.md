@@ -11,7 +11,6 @@ Welcome to the CAlerts wiki!
 **Product**  
 [User Documentation](https://github.com/adhocteam/ca-alert/wiki/User-Documentation)   
 [Hazard Data Sources](https://github.com/adhocteam/ca-alert/wiki/Hazard-data-sources)  
-[Future Feature Ideas](https://github.com/adhocteam/ca-alert/wiki/Future-Feature-Ideas)
 
 **Methods**   
 [Code Review, Continuous Integration, & Deployment Process](https://github.com/adhocteam/ca-alert/wiki/Code-review,-continuous-integration,-and-deployment-processes)    

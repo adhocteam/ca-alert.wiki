@@ -3,10 +3,10 @@ We have thirteen business days.
 
 [Goals](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#goals) |
 [Product Team](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#product-team) |
-[Tech Stack](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#tech-stack) |
 [Meeting Notes](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#meeting-notes) |
+[Tech Stack](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#tech-stack) |
 [Scope](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#scope) |
-[Chat Log](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#chat-log) |
+[Chat Log](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#chat-log) 
 
 ## Goals
 - Confirm that we want to build a web app
@@ -27,28 +27,26 @@ We have thirteen business days.
 - Visual designer - Danny
 - FE developer - Paul
 - BE developer - Aubrey
-- Delivery manager - Wryen
+- Delivery Manager - Wryen
 
 ## Meeting Notes:
--Action Item: Create github-
 
 Calendar Notes 
--- Laura Blackout: 16th, 17th, 3rd
--- Wryen Blackout: 21st, 22nd
--- Danny Blackout: ??
+- Laura Blackout: 16th, 17th, 3rd
+- Wryen Blackout: 21st, 22nd
+- Danny Blackout: ??
 
-Action Item DanX: Research Geo services
-Action Item Aubrey: add NFRs to git hub & start work on them
-Action Item Greg: gethub repo
-Action Item Wryen: github issues
-Action Item Danny: QPP materials to github
--Action Item: Loop in Paul as FE-
+Action Item DanX: Research Geo services  
+Action Item Aubrey: add NFRs to git hub & start work on them  
+Action Item Greg: GitHub repo, Loop in Paul as FE
+Action Item Wryen: Github issues  
+Action Item Danny: QPP materials to GitHub  
 
 ## Tech Stack 
-- Twilio for messaging
-- User Research 
--- We will use Cohorts to: collect and segment relevant members. Pay them a $5 VISA gift card
--- Some user research audio/ screenshare/ video
+- Twilio for messaging  
+- User Research   
+  - We will use Cohorts to: collect and segment relevant members. Pay them a $5 VISA gift card  
+  - Some user research audio/ screen share/ video  
 
 ## Scope
 Single page web application that pushes SMS, email 

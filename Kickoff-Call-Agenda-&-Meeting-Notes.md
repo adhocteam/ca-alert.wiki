@@ -1,7 +1,7 @@
 # California Agile: Kickoff 
 We have thirteen business days.
 
-[Goals]()
+[Goals](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#goals)
 [Product Team]()
 [Tech Stack]()
 [User Research]()

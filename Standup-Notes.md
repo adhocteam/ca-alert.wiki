@@ -1,9 +1,28 @@
+# 3.2.17
+- Team Reviewed all open tickets for blockers
+- Team goal: stop editing repo at 2pm EST
+- Code Freeze at 12pm EST
+- Full court press on testing in the morning
+- Address any issues that crop up in testing as they are found in the mornining
+- Final Prose review tonight on all repo readme.md files and wiki
+
+# 3.1.17
+Aubrey - working on README.md and USDS checklist
+Mel - working on patternlab, need to review with Danny; other notification systems research, filling Front End style where she can
+Paul - finished Hazard updates
+Wryen - logged a lot of bugs that need team prioritization
+Everyone - Review open items and re-prioritize backlog
+
+# 2.28.17
+
+Aubrey- Documenting Email Trap for dev testing
+
 #2.27.17
 Aubrey - Helping gram, Technical Approach Document, Admin Reporting API work next  
 Danny - working with Paul & Graham to remove blockers running locally, next implement mockups  
 Graham - added SMS front end, looking into bug on https://github.com/adhocteam/ca-alert/issues/38, starting work  
 Paul - refreshing the hazard data & normalizing the data, need to figure out how to trigger as alerts  
-Wryen - 
+Wryen - no updates
 
 #2.24.17
 Wryen - validating & testing completed tickets, found an issue adding places  

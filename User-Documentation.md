@@ -14,15 +14,17 @@
 
 # Resident Activities  
 
-## Add a Place  
-{insert image}  
+## Add a Place   
+![Go to Add a Place from Dashboard -> Places](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/03-add-place/add-place-01-add-a-place.gif)
 
 1. Search for a Place  
-{insert image}  
+![Search for a Place](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/03-add-place/add-place-02-search-for-place.gif)
+
 2. Name a Place  
-{insert image}  
+![Name a Place](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/03-add-place/add-place-03-name-a-place.gif)
+
 3. Click Save  
-4. Add Another Place
+![Click Save](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/03-add-place/add-place-04-save-place.gif)
 
 ## Set Communications Preferences
 

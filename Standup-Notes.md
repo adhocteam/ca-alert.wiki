@@ -7,11 +7,11 @@
 - Final Prose review tonight on all repo readme.md files and wiki
 
 # 3.1.17
-Aubrey - working on README.md and USDS checklist
-Mel - working on patternlab, need to review with Danny; other notification systems research, filling Front End style where she can
-Paul - finished Hazard updates
-Wryen - logged a lot of bugs that need team prioritization
-Everyone - Review open items and re-prioritize backlog
+- Aubrey - working on README.md and USDS checklist
+- Mel - working on patternlab, need to review with Danny; other notification systems research, filling Front End style where she can
+- Paul - finished Hazard updates
+- Wryen - logged a lot of bugs that need team prioritization
+- Everyone - Review open items and re-prioritize backlog
 
 # 2.28.17
 

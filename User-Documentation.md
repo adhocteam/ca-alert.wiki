@@ -38,9 +38,10 @@
 ### View Previous Alerts
 
 1. View All Alerts Sent to your places  
-{insert image}  
+![View all previous alerts](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/05-previous-alerts/prev-alerts-01-view-all.gif)
+
 2. Click on Alerts to see the details of each Alert  
-{insert image}  
+![View details previous alert](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/05-previous-alerts/prev-alerts-02-view-details.gif) 
 
 # Admin Users 
 

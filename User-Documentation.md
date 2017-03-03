@@ -31,7 +31,7 @@
 ![Add and confirm phone](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/04-communication-preferences/comms-02-add-phone.gif)
 3. Deactivate a Phone Number
 4. Activate a Phone Number
-1![Deactivate and activate phone](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/04-communication-preferences/comms-04-deactivate-phone.gif)
+![Deactivate and activate phone](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/04-communication-preferences/comms-04-deactivate-phone.gif)
 
 ### View Previous Alerts
 

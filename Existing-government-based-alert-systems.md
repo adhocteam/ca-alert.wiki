@@ -1,2 +1,0 @@
-###FEMA Text Messages###
-The [Federal Emergency Management Agency](https://www.fema.gov/) (FEMA) has a [text message function](https://www.fema.gov/text-messages) that allows people to "engage with us using the normal text message functionality on your phone". This is not an alert system per se, but it does offer place-based information when the user enters a zip code.

@@ -5,7 +5,7 @@ Welcome to the CAlerts wiki!
 [Prototype Team](https://github.com/adhocteam/ca-alert/wiki/Sprint-Team-Team)  
 
 **Research**  
-[Other Government Alert Systems](https://github.com/adhocteam/ca-alert/wiki/Existing-government-based-alert-systems)  
+@mel keep or kill? [Other Government Alert Systems](https://github.com/adhocteam/ca-alert/wiki/Existing-government-based-alert-systems)  
 [GEO Data Research](https://github.com/adhocteam/ca-alert/wiki/Geo-Data-Research)  
 
 **Product**  
@@ -18,6 +18,3 @@ Welcome to the CAlerts wiki!
 [Continuous Monitoring](https://github.com/adhocteam/ca-alert/wiki/Continuous-Monitoring)  
 [Stanup Notes](https://github.com/adhocteam/ca-alert/wiki/Standup-Notes)  
 
-
-**Technical Approach**  
-[API](https://github.com/adhocteam/ca-alert/wiki/API)

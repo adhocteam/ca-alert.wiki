@@ -1,4 +1,4 @@
-Welcome to the CAlerts wiki!
+Following is a collection of notes, research, and documentation related to the creation of the CAlerts prototype.
 
 **Planning**  
 [Kickoff Call Notes](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes)  

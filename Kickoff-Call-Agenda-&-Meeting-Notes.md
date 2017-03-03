@@ -20,12 +20,13 @@ Application Purpose / User Stories:
 - All development complete by Tuesday, February 28, 2017
 
 ## Product Team
-- Product Manager - Wryen
+- Product Manager - Leanna
 - Technical Architect - Aubrey
 - User Researcher - Laura
 - Visual designer - Danny
 - FE developer - Paul
 - BE developer - Aubrey
+- Delivery manager - Wryen
 
 ## Meeting Notes:
 -Action Item: Create github-

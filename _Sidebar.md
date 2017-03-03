@@ -3,7 +3,6 @@
 [Prototype Team](https://github.com/adhocteam/ca-alert/wiki/Sprint-Team-Team)  
 
 **Research**  
-@mel keep or kill? [Other Government Alert Systems](https://github.com/adhocteam/ca-alert/wiki/Existing-government-based-alert-systems)  
 [GEO Data Research](https://github.com/adhocteam/ca-alert/wiki/Geo-Data-Research)  
 
 **Product**  

@@ -5,7 +5,7 @@ We have thirteen business days.
 [Product Team](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#product-team) |
 [Meeting Notes](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#meeting-notes) |
 [Tech Stack](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#tech-stack) |
-[Scope](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#scope) |
+[Scope](https://github.com/adhocteam/ca-alert/wiki/Kickoff-Call-Agenda-&-Meeting-Notes#scope) 
 
 ## Goals
 - Confirm that we want to build a web app

@@ -2,7 +2,6 @@ Welcome to the CAlerts wiki!
 
 **Planning**  
 [Requirements](https://github.com/adhocteam/ca-alert/wiki/Requirements-Planning)  
-[USDS Playbook Check List](https://github.com/adhocteam/ca-alert/wiki/USDS-Playbook-Checklist)  
 
 **Product**  
 [User Documentation](https://github.com/adhocteam/ca-alert/wiki/User-Documentation)   

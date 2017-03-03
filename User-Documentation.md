@@ -46,12 +46,12 @@
 
 ## Alerts
 1. Click on an Alert to view previously created Alerts
-{insert image}  
+![View previous alerts](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/06-admin-alerts/admin-02-previous-alerts.gif)
 2. Create a new Alert
-{insert image}  
+![Create alert](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/06-admin-alerts/admin-03-create-alert.gif)
 
 ## Analytics
 **Communication Methods** - shows the number of users currently signed up for each communication method  
 **User Signups** - shows the number of new users that signed up over the last eight days  
 **Alerts** - shows the total number of alerts sent over all methods on a given day  
-{insert image}  
+![Analytics](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/07-admin-analytics/admin-analytics.gif) 

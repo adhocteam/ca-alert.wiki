@@ -14,5 +14,5 @@ Welcome to the CAlerts wiki!
 **Methods**   
 [Code Review, Continuous Integration, & Deployment Process](https://github.com/adhocteam/ca-alert/wiki/Code-review,-continuous-integration,-and-deployment-processes)    
 [Continuous Monitoring](https://github.com/adhocteam/ca-alert/wiki/Continuous-Monitoring)  
-[Stanup Notes](https://github.com/adhocteam/ca-alert/wiki/Standup-Notes)  
+[Standup Notes](https://github.com/adhocteam/ca-alert/wiki/Standup-Notes)  
 

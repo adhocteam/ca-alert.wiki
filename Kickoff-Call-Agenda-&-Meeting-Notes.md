@@ -1,11 +1,11 @@
 # California Agile: Kickoff 
 We have thirteen business days.
 
-Goals
-Product Team
-Tech Stack
-User Research
-Application Purpose / User Stories:
+[Goals]()
+[Product Team]()
+[Tech Stack]()
+[User Research]()
+[Application Purpose / User Stories]()
 
 ## Goals
 - Confirm that we want to build a web app

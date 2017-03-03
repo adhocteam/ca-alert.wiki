@@ -1,15 +1,14 @@
 # Resident Create Account
-1. Click Create Account  
-{insert image}  
-2. Enter Email & Password  
-{insert image}  
+1. Enter Email & Password  
+![Create account](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/01-sign-up/signup-02-create-account.gif)
+![Validate message](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/01-sign-up/signup-03-confirm.png)
 3. Click on Email Validation Link  
-{insert image}  
+![Email confirmation](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/01-sign-up/signup-04-confirm-email.png)
 
 # Resident Log In  
 1. Enter Email & Password  
 2. Click Log In  
-{insert image}  
+![Sign in](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/02-sign-in/sign-in-01-sign-in.gif)
 
 # Resident Activities  
 ## Add a Place  
@@ -23,16 +22,14 @@
 4. Add Another Place
 
 ## Set Communications Preferences
-{inset image}
+![Communication Preferences](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/04-communication-preferences/comms-01-default.png)
 
 1. Add a Phone Number
-{inset image}
 2. Confirm Phone Number
-{inset image}
+![Add and confirm phone](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/04-communication-preferences/comms-02-add-phone.gif)
 3. Deactivate a Phone Number
-{inset image}
 4. Activate a Phone Number
-{inset image}
+1![Deactivate and activate phone](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/04-communication-preferences/comms-04-deactivate-phone.gif)
 
 ### View Previous Alerts
 

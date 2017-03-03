@@ -14,43 +14,42 @@
 - Everyone - Review open items and re-prioritize backlog
 
 # 2.28.17
-
-Aubrey- Documenting Email Trap for dev testing
+- Aubrey- Documenting Email Trap for dev testing  
+- Team Reviewed all open tickets for blockers  
+- Wryen & Leanna updated project board by priority & assigned tickets 
 
 #2.27.17
-Aubrey - Helping gram, Technical Approach Document, Admin Reporting API work next  
-Danny - working with Paul & Graham to remove blockers running locally, next implement mockups  
-Graham - added SMS front end, looking into bug on https://github.com/adhocteam/ca-alert/issues/38, starting work  
-Paul - refreshing the hazard data & normalizing the data, need to figure out how to trigger as alerts  
-Wryen - no updates
+- Aubrey - Helping gram, Technical Approach Document, Admin Reporting API work next  
+- Danny - working with Paul & Graham to remove blockers running locally, next implement mockups  
+- Graham - added SMS front end, looking into bug on https://github.com/adhocteam/ca-alert/issues/38, starting work  
+- Paul - refreshing the hazard data & normalizing the data, need to figure out how to trigger as alerts  
+- Wryen - no updates
 
 #2.24.17
-Wryen - validating & testing completed tickets, found an issue adding places  
-Graham - getting up to speed  
-Greg - no updates, next: review ReadMe, available for testing  
-Laura - 2nd Gov. Employee Interview today. [Raw notes](https://drive.google.com/drive/folders/0B19hZbOflvT6MThRa3I5NmlISDA). Blocker: Still need more residents for user testing  
-Mel - working on homepage design   
-Juliana - Administrative materials review is complete, Mailing of CA foreign LLC business registration is complete, business license not filed because we don't qualify to file this registration unless we reasonably expect to have more than 10 employees in CA for this program in 2017, certificate of insurance ordered from The Hartford for digital delivery to @leanna on 2/21. Need to verify next week that she received it. => All Administrative tasks assigned to me are DONE. 
+- Wryen - validating & testing completed tickets, found an issue adding places  
+- Graham - getting up to speed  
+- Greg - no updates, next: review ReadMe, available for testing  
+- Laura - 2nd Gov. Employee Interview today. [Raw notes](https://drive.google.com/drive/folders/0B19hZbOflvT6MThRa3I5NmlISDA). Blocker: Still need more residents for user testing  
+- Mel - working on homepage design   
+- Juliana - Administrative materials review is complete, Mailing of CA foreign LLC business registration is complete, business license not filed because we don't qualify to file this registration unless we reasonably expect to have more than 10 employees in CA for this program in 2017, certificate of insurance ordered from The Hartford for digital delivery to @leanna on 2/21. Need to verify next week that she received it. => All Administrative tasks assigned to me are DONE. 
 
 #2.23.17
-Aubrey - Updated Documentation ReadMe.md with USDS notes, Question & Response Details. Next: API Endpoints for Admin Reporting  
-Danny - 2 feedback sessions, prepping for wireframe branch, next: front end styling  
-Laura - 2 feedback sessions, working on research summary, blocker: need more participants  
-Mel - No updates  
-Paul - Added UI for Admin manual alerts, Onboarding Graham Smith to help out with front end, next: searching for users to create new admins  
-Wryen - no updates, spent most of the day on a plane  
+- Aubrey - Updated Documentation ReadMe.md with USDS notes, Question & Response Details. Next: API Endpoints for Admin Reporting  
+- Danny - 2 feedback sessions, prepping for wireframe branch, next: front end styling  
+- Laura - 2 feedback sessions, working on research summary, blocker: need more participants  
+- Mel - No updates  
+- Paul - Added UI for Admin manual alerts, Onboarding Graham Smith to help out with front end, next: searching for users to create new admins  
+- Wryen - no updates, spent most of the day on a plane  
 
 
 # 2.17.17
-
-Paul: finished hazards reading API, looking to finish basic front end Saturday  
-Wryen: no updates  
-Aubrey - finished Auth & Places API; working on address API  
-Danny & Mel: finished workflows. Next: Admin Wireframes  
-Leanna: User interview with Laura, Q&A Review with Danny & DanX  
+- Paul: finished hazards reading API, looking to finish basic front end Saturday  
+- Wryen: no updates  
+- Aubrey - finished Auth & Places API; working on address API  
+- Danny & Mel: finished workflows. Next: Admin Wireframes  
+- Leanna: User interview with Laura, Q&A Review with Danny & DanX  
 
 # 2.16.17
-
 - What is ready to user testing tomorrow?  
 -- [User Research Participation Survey](https://adhocteamus.wufoo.com/forms/z2a3yzs0b6ppaq/) is ready to roll    
 - Are we on track to deliver on 2/28?  YES  
@@ -63,7 +62,7 @@ Laura
 - Budget: $5 to volunteer, $25 per 30 min session  
 
 Wryen
-- Tonight: RTF PDF and updating tickets with references  
+- Tonight: Review PDF and updating tickets with references  
 - Playbook review   
 
 Aubrey
@@ -75,7 +74,7 @@ Aubrey
 DanX
 - Thinking  
 - Alarms:   
-1. USDS Playbook and Requirements - how to document Leanna product ownership  
+1. USDS Playbook and Requirements - how to document Leanna product ownership?  
 2. How do we create the technical approach artifact?  
 
 Danny  

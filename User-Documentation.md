@@ -1,4 +1,5 @@
 # Resident Create Account
+
 1. Enter Email & Password  
 ![Create account](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/01-sign-up/signup-02-create-account.gif)
 ![Validate message](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/01-sign-up/signup-03-confirm.png)
@@ -6,11 +7,13 @@
 ![Email confirmation](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/01-sign-up/signup-04-confirm-email.png)
 
 # Resident Log In  
+
 1. Enter Email & Password  
 2. Click Log In  
 ![Sign in](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/02-sign-in/sign-in-01-sign-in.gif)
 
 # Resident Activities  
+
 ## Add a Place  
 {insert image}  
 
@@ -22,7 +25,6 @@
 4. Add Another Place
 
 ## Set Communications Preferences
-![Communication Preferences](https://github.com/adhocteam/ca-alert/blob/master/design/screenshots/04-communication-preferences/comms-01-default.png)
 
 1. Add a Phone Number
 2. Confirm Phone Number
